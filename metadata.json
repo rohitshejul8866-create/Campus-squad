@@ -1,0 +1,6 @@
+{
+  "name": "Swiggy Campus Squad",
+  "description": "Collaborative campus group food ordering prototype for Swiggy Food for Thought 2.0.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

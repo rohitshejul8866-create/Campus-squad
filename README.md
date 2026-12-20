@@ -1,4 +1,4 @@
-# 🍱 Swiggy Campus Circles — Concept Prototype
+# 🍱 Swiggy Campus squad — Concept Prototype
 
 > **Swiggy Food for Thought 2.0 Competition Entry**  
 > *Tagline:* **Your Campus. Your Circle. Your Food.**  
